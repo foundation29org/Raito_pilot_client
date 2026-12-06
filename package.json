@@ -87,7 +87,7 @@
     "webpack-dev-server": "^5.2.6",
     "less": "^4.9.0",
     "body-parser": "^1.20.6",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.1",
     "follow-redirects": "^1.16.1",
     "qs": "^6.16.2"
   },
