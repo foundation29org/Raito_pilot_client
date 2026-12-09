@@ -835,7 +835,7 @@
        "t1.1":"Merci, rejoindre une association de patients vous permet de booster la recherche en agrégeant vos données avec celles d'autres patients. Nous vous demanderons plus tard si vous avez adhéré.",
        "t2":"Merci, veuillez sélectionner votre organisation de patients",
        "t3":"Vous souhaitez partager vos données avec votre groupe de patients ?",
-       "p1":"C'est votre chance de changer l'avenir de votre maladie. Vos données seront anonymisées et agrégées avec celles d'autres patients pour stimuler les études de qualité de vie, le développement de nouveaux médicaments et la recherche clinique.",
+       "p1":"C'est votre chance de changer l'avenir de votre maladie. Votre organisation de patients recevra vos données sans votre nom ni vos coordonnées, identifiées par un code : année de naissance, sexe, pays et les données de santé que vous enregistrez dans Raito. Elles serviront à stimuler les études de qualité de vie, le développement de nouveaux médicaments et la recherche clinique.",
        "p1.1":"Vos données seront envoyées périodiquement à votre organisation de patients. Vous pouvez accorder et révoquer l'accès à tout moment en un seul clic depuis Raito.",
        "p2":"Merci.",
        "p2.1":"Ok, nous vous demanderons plus tard.",
@@ -982,11 +982,11 @@
        "When and for how long it is shared":"Quand et pendant combien de temps il est partagé",
        "Consent for editing and new input capabilities":"Consentement pour l'édition et nouvelles capacités d'entrée",
        "Use this dashboard to accept":"Utilisez ce tableau de bord pour accepter, vous informer ou refuser l'accès à vos données à tout moment.",
-       "Share your data anonymously with your patient group":"Partagez vos données de manière anonyme avec votre groupe de patients",
+       "Share your data anonymously with your patient group":"Partagez vos données avec votre groupe de patients, sans votre nom ni vos coordonnées",
        "You do not belong to any patient group":"Vous n'appartenez à aucun groupe de patients",
        "Here is a message on why this is important":"Raito travaille avec des groupes de patients pour obtenir des ensembles de données. C'est la façon dont vous pouvez collaborer à la recherche sur votre maladie.",
        "note1": "Dans les systèmes traditionnels, vous n'avez pas le contrôle de vos données, mais nous voulons changer cela.",
-       "note2": "En donnant le consentement à votre organisation pour accéder à vos données de manière anonyme, nous utilisons une identité décentralisée, de sorte que vous ayez le contrôle de vos données, tout en maintenant la confidentialité et la sécurité. Vous pouvez donner votre consentement et le refuser quand vous le souhaitez.",
+       "note2": "En donnant le consentement à votre organisation pour accéder à vos données sans votre nom ni vos coordonnées, nous utilisons une identité décentralisée, de sorte que vous ayez le contrôle de vos données, tout en maintenant la confidentialité et la sécurité. Vous pouvez donner votre consentement et le refuser quand vous le souhaitez.",
        "note3": "Lorsque vous donnez votre consentement, vous en aurez la preuve sur votre téléphone portable.",
        "note4": "Si vous changez d'organisation, vous cesserez de partager avec l'organisation précédente, et vous devrez donner à nouveau votre consentement pour la nouvelle organisation que vous avez choisie.",
        "Add patient group":"Ajouter un groupe de patients",
@@ -1178,5 +1178,15 @@
       "Enter symptom name": "Entrez le nom du symptôme",
       "Symptom name required": "Le nom du symptôme est obligatoire",
       "Custom symptom": "Symptôme personnalisé"
-    }
- }
+    },
+  "terms": {
+    "title": "Politique de confidentialité",
+    "text": "Pour utiliser Raito, vous devez lire et accepter la Politique de confidentialité. Elle explique quelles données nous conservons, à quoi elles servent et comment exercer vos droits.",
+    "link": "Lire la Politique de confidentialité",
+    "check": "J'ai lu et j'accepte la Politique de confidentialité et je consens au traitement de mes données de santé pour utiliser Raito.",
+    "required": "Cochez la case pour continuer",
+    "accept": "Accepter et continuer",
+    "exit": "Se déconnecter",
+    "notice": "Lors de votre première connexion, nous vous demanderons d'accepter la"
+  }
+}

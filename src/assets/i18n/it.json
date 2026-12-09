@@ -835,7 +835,7 @@
        "t1.1":"Grazie, entrare a far parte di un'organizzazione di pazienti ti consente di potenziare la ricerca aggregando i tuoi dati con i dati di altri pazienti. Ti chiederemo in seguito per vedere se ti sei iscritto.",
        "t2":"Grazie, seleziona l'organizzazione del tuo paziente",
        "t3":"Vuoi condividere i tuoi dati con il tuo gruppo di pazienti?",
-       "p1":"Questa è la tua occasione per cambiare il futuro della tua malattia. I tuoi dati saranno resi anonimi e aggregati con quelli di altri pazienti per migliorare gli studi sulla qualità della vita, lo sviluppo di nuovi farmaci e la ricerca clinica.",
+       "p1":"Questa è la tua occasione per cambiare il futuro della tua malattia. La tua organizzazione di pazienti riceverà i tuoi dati senza il tuo nome né i tuoi recapiti, identificati da un codice: anno di nascita, sesso, paese e i dati sanitari che registri in Raito. Saranno usati per migliorare gli studi sulla qualità della vita, lo sviluppo di nuovi farmaci e la ricerca clinica.",
        "p1.1":"I tuoi dati saranno inviati periodicamente alla tua organizzazione del paziente. Puoi concedere e revocare l'accesso in qualsiasi momento con un solo tap da Raito.",
        "p2":"Grazie.",
        "p2.1":"Ok, te lo chiederemo più tardi.",
@@ -982,11 +982,11 @@
        "When and for how long it is shared":"Quando e per quanto tempo è condiviso",
        "Consent for editing and new input capabilities":"Consenso per la modifica e nuove funzionalità di input",
        "Use this dashboard to accept":"Utilizza questa dashboard per accettare, informarti o negare l'accesso ai tuoi dati in qualsiasi momento.",
-       "Share your data anonymously with your patient group":"Condividi i tuoi dati in modo anonimo con il tuo gruppo di pazienti",
+       "Share your data anonymously with your patient group":"Condividi i tuoi dati con il tuo gruppo di pazienti, senza il tuo nome né i tuoi recapiti",
        "You do not belong to any patient group":"Non appartieni a nessun gruppo di pazienti",
        "Here is a message on why this is important":"Raito lavora con gruppi di pazienti per ottenere set di dati. È il modo in cui puoi collaborare alla ricerca sulla tua malattia.",
        "note1": "Nei sistemi tradizionali non avete il controllo dei vostri dati, ma noi vogliamo cambiare questa situazione.",
-       "note2": "Dando il consenso alla vostra organizzazione per accedere ai vostri dati in modo anonimo, utilizziamo l'identità decentralizzata, in modo che abbiate il controllo dei vostri dati, mantenendo al contempo la privacy e la sicurezza. Potete dare il vostro consenso e rifiutarlo quando volete.",
+       "note2": "Dando il consenso alla vostra organizzazione per accedere ai vostri dati senza il vostro nome né i vostri recapiti, utilizziamo l'identità decentralizzata, in modo che abbiate il controllo dei vostri dati, mantenendo al contempo la privacy e la sicurezza. Potete dare il vostro consenso e rifiutarlo quando volete.",
        "note3": "Quando date il vostro consenso, ne avrete la prova sul vostro cellulare.",
        "note4": "Se si cambia organizzazione, si interrompe la condivisione con l'organizzazione precedente e si deve fornire nuovamente il consenso per la nuova organizzazione selezionata.",
        "Add patient group":"Aggiungi gruppo di pazienti",
@@ -1178,5 +1178,15 @@
       "Enter symptom name": "Inserisci il nome del sintomo",
       "Symptom name required": "Il nome del sintomo è obbligatorio",
       "Custom symptom": "Sintomo personalizzato"
-    }
- }
+    },
+  "terms": {
+    "title": "Informativa sulla privacy",
+    "text": "Per usare Raito devi leggere e accettare l'Informativa sulla privacy. Spiega quali dati conserviamo, per cosa li usiamo e come esercitare i tuoi diritti.",
+    "link": "Leggi l'Informativa sulla privacy",
+    "check": "Ho letto e accetto l'Informativa sulla privacy e acconsento al trattamento dei miei dati sanitari per usare Raito.",
+    "required": "Seleziona la casella per continuare",
+    "accept": "Accetta e continua",
+    "exit": "Esci",
+    "notice": "Al primo accesso ti chiederemo di accettare la"
+  }
+}

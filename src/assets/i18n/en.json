@@ -835,7 +835,7 @@
     "t1.1": "Thanks, joining a patient organization lets you boost research by aggregating your data with the data of other patients. We will ask you later to see whether you have joined.",
     "t2": "Thanks, please select your patient organization",
     "t3": "Do you want to share your data with your patient group?",
-    "p1": "This is your chance to change the future of your disease. Your data will be anonymised and aggregated with other patients' to boost quality of life studies, the development of new drugs and clinical research.",
+    "p1": "This is your chance to change the future of your disease. Your patient organisation will receive your data without your name or contact details, identified by a code: year of birth, sex, country and the health data you record in Raito. They will be used to boost quality of life studies, the development of new drugs and clinical research.",
     "p1.1": "Your data will be sent periodically to your patient organization. You can grant and revoke access at any moment with a single tap from Raito.",
     "p2": "Thank you.",
     "p2.1": "Ok, we will ask you later.",
@@ -985,11 +985,11 @@
     "When and for how long it is shared": "When and for how long it is shared",
     "Consent for editing and new input capabilities": "Consent for editing and new input capabilities",
     "Use this dashboard to accept": "Use this dashboard to accept, get informed or deny access to your data at anytime.",
-    "Share your data anonymously with your patient group": "Share your data anonymously with your patient group",
+    "Share your data anonymously with your patient group": "Share your data with your patient group, without your name or contact details",
     "You do not belong to any patient group": "You do not belong to any patient group",
     "Here is a message on why this is important": "Raito works with groups of patients to get data sets. It's the way you can collaborate in the research about your disease.",
     "note1": "In traditional systems, you don't have control of your data, but we want to change that.",
-    "note2": "By giving consent to your organization to access your data anonymously, we use decentralized identity, so that you have control of your data, while maintaining privacy and security. You can give your consent and refuse it whenever you want.",
+    "note2": "By giving consent to your organization to access your data without your name or contact details, we use decentralized identity, so that you have control of your data, while maintaining privacy and security. You can give your consent and refuse it whenever you want.",
     "note3": "When you give your consent, you will have the proof of it on your mobile phone.",
     "note4": "If you change the organization, you will stop sharing with the previous organization, and you will have to give consent again for the new one you have selected.",
     "Add patient group": "Add patient group",
@@ -1182,5 +1182,15 @@
     "Enter symptom name": "Enter symptom name",
     "Symptom name required": "Symptom name is required",
     "Custom symptom": "Custom symptom"
+  },
+  "terms": {
+    "title": "Privacy Policy",
+    "text": "To use Raito we need you to read and accept the Privacy Policy. It explains what data we keep, what we use it for and how to exercise your rights.",
+    "link": "Read the Privacy Policy",
+    "check": "I have read and accept the Privacy Policy and I consent to the processing of my health data in order to use Raito.",
+    "required": "Tick the box to continue",
+    "accept": "Accept and continue",
+    "exit": "Log out",
+    "notice": "The first time you log in we will ask you to accept the"
   }
 }
