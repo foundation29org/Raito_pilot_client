@@ -19,6 +19,11 @@ import { LayoutService } from 'app/shared/services/layout.service';
 import { WINDOW } from 'app/shared/services/window.service';
 import { Router, NavigationEnd } from '@angular/router';
 import { filter } from 'rxjs/operators';
+import { HttpClient } from '@angular/common/http';
+import { TranslateService } from '@ngx-translate/core';
+import { environment } from 'environments/environment';
+import { AuthService } from 'app/shared/auth/auth.service';
+import Swal from 'sweetalert2';
 
 @Component({
     selector: "app-full-layout",
@@ -53,7 +58,10 @@ export class FullLayoutComponent implements OnInit, AfterViewInit, OnDestroy {
     @Inject(WINDOW) private window: Window,
     private renderer: Renderer2,
     private cdr: ChangeDetectorRef,
-    private deviceService: DeviceDetectorService
+    private deviceService: DeviceDetectorService,
+    private http: HttpClient,
+    private translate: TranslateService,
+    private authService: AuthService
   ) {
 
     this.config = this.configService.templateConf;
@@ -72,7 +80,51 @@ export class FullLayoutComponent implements OnInit, AfterViewInit, OnDestroy {
       });
   }
 
+  // The user must accept the current privacy policy before using the app. The server keeps the date and the version.
+  checkTerms() {
+    if (!this.authService.isAuthenticated()) {
+      return;
+    }
+    this.http.get(environment.api + '/api/terms').subscribe((res: any) => {
+      if (res && res.accepted === false) {
+        this.askTerms(res.version);
+      }
+    }, (err) => {
+      console.log(err);
+    });
+  }
+
+  askTerms(version: string) {
+    const keys = ['terms.title', 'terms.text', 'terms.link', 'terms.check', 'terms.required', 'terms.accept', 'terms.exit'];
+    this.translate.get(keys).subscribe((t: any) => {
+      Swal.fire({
+        title: t['terms.title'],
+        html: '<p>' + t['terms.text'] + '</p><p><a href="/privacy-policy" target="_blank" rel="noopener">' + t['terms.link'] + '</a></p>',
+        input: 'checkbox',
+        inputValue: 0,
+        inputPlaceholder: t['terms.check'],
+        inputValidator: (value: any) => (!value ? t['terms.required'] : null),
+        confirmButtonText: t['terms.accept'],
+        showCancelButton: true,
+        cancelButtonText: t['terms.exit'],
+        allowOutsideClick: false,
+        allowEscapeKey: false,
+        reverseButtons: true
+      }).then((result) => {
+        if (result.isConfirmed) {
+          this.http.put(environment.api + '/api/terms', { accepted: true, version: version }).subscribe(() => { }, (err) => {
+            console.log(err);
+            this.askTerms(version);
+          });
+        } else {
+          this.authService.logout();
+        }
+      });
+    });
+  }
+
   ngOnInit() {
+    this.checkTerms();
     this.configSub = this.configService.templateConf$.subscribe((templateConf) => {
       if (templateConf) {
         this.config = templateConf;

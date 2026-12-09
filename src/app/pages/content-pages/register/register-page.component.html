@@ -37,6 +37,8 @@
                     (click)="authServiceFirebase.SignUp(userEmail.value, userPwd.value)" />
                 </div>
 
+                <p class="font-small-2 text-muted mt-2 mb-0">{{'terms.notice' | translate }} <a routerLink="/privacy-policy" target="_blank" rel="noopener">{{'registration.Privacy Policy' | translate }}</a>.</p>
+
                 <div class="redirectToLogin mt-4">
                   <span>{{'login.Already have an account?' | translate}}
                     <span class="danger pointer" (click)="goToLogin()">{{'login.Log In' | translate}}</span></span>
