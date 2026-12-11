@@ -24,7 +24,8 @@ import { SearchService } from 'app/shared/services/search.service';
 import * as chartsData from 'app/shared/configs/general-charts.config';
 import { ColorHelper, ScaleType } from '@swimlane/ngx-charts';
 import { DomSanitizer } from '@angular/platform-browser';
-import { Observable, interval } from 'rxjs';
+import { Observable, interval, from } from 'rxjs';
+import { switchMap } from 'rxjs/operators';
 import { OpenAiService } from 'app/shared/services/openAi.service';
 declare let html2canvas: any;
 declare var device;
@@ -787,8 +788,11 @@ deleteData(data){
   this.deleting = true;
   var password = sha512(data.uid);
   var info = {email:data.email,password:password, uid:data.uid};
-  this.subscription.add( this.http.post(environment.api+'/api/deleteaccount/'+this.authService.getIdUser(), info)
-  .subscribe( (res : any) => {
+  // El servidor identifica al usuario con el ID token de Firebase.
+  const idToken$ = from(this.authServiceFirebase.afAuth.currentUser.then(u => u ? u.getIdToken() : null));
+  this.subscription.add( idToken$.pipe(
+    switchMap(idToken => this.http.post(environment.api+'/api/deleteaccount/'+this.authService.getIdUser(), { ...info, idToken: idToken }))
+  ).subscribe( (res : any) => {
     if(res.message=='The case has been eliminated'){
       Swal.fire({
         title: this.translate.instant("generics.It has been successfully removed"),
