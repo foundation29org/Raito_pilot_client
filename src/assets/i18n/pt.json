@@ -835,7 +835,7 @@
        "t1.1":"Obrigado, ingressar em uma organização de pacientes permite aumentar a pesquisa agregando seus dados com os dados de outros pacientes. Vamos pedir-lhe mais tarde para ver se você se juntou.",
        "t2":"Obrigado, selecione sua organização de pacientes",
        "t3":"Deseja compartilhar seus dados com seu grupo de pacientes?",
-       "p1":"Esta é a sua chance de mudar o futuro da sua doença. Seus dados serão anonimizados e agregados aos de outros pacientes para impulsionar estudos de qualidade de vida, desenvolvimento de novos medicamentos e pesquisas clínicas.",
+       "p1":"Esta é a sua chance de mudar o futuro da sua doença. A sua organização de pacientes receberá os seus dados sem o seu nome nem dados de contacto, identificados por um código: ano de nascimento, sexo, país e os dados de saúde que registar no Raito. Serão usados para impulsionar estudos de qualidade de vida, o desenvolvimento de novos medicamentos e a investigação clínica.",
        "p1.1":"Seus dados serão enviados periodicamente para sua organização de pacientes. Você pode conceder e revogar o acesso a qualquer momento com um único toque do Raito.",
        "p2":"Obrigada.",
        "p2.1":"Ok, perguntaremos mais tarde.",
@@ -982,11 +982,11 @@
        "When and for how long it is shared":"Quando e por quanto tempo é compartilhado",
        "Consent for editing and new input capabilities":"Consentimento para edição e novos recursos de entrada",
        "Use this dashboard to accept":"Use este painel para aceitar, se informar ou negar o acesso aos seus dados a qualquer momento.",
-       "Share your data anonymously with your patient group":"Compartilhe seus dados anonimamente com seu grupo de pacientes",
+       "Share your data anonymously with your patient group":"Compartilhe seus dados com seu grupo de pacientes, sem o seu nome nem dados de contacto",
        "You do not belong to any patient group":"Você não pertence a nenhum grupo de pacientes",
        "Here is a message on why this is important":"A Raito trabalha com grupos de pacientes para obter conjuntos de dados. É a forma como você pode colaborar na pesquisa sobre sua doença.",
        "note1": "Nos sistemas tradicionais, não tem o controlo dos seus dados, mas queremos mudar isso.",
-       "note2": "Ao dar o consentimento à sua organização para aceder aos seus dados de forma anónima, usamos uma identidade descentralizada, para que tenha o controlo dos seus dados, mantendo ao mesmo tempo a privacidade e segurança. Pode dar o seu consentimento e recusá-lo sempre que o desejar.",
+       "note2": "Ao dar o consentimento à sua organização para aceder aos seus dados sem o seu nome nem dados de contacto, usamos uma identidade descentralizada, para que tenha o controlo dos seus dados, mantendo ao mesmo tempo a privacidade e segurança. Pode dar o seu consentimento e recusá-lo sempre que o desejar.",
        "note3": "Ao dar o seu consentimento, terá a prova do mesmo no seu telemóvel.",
        "note4": "Se mudar a organização, deixará de partilhar com a organização anterior, e terá de dar novamente o seu consentimento para a nova organização que seleccionou.",
        "Add patient group":"Adicionar grupo de pacientes",
@@ -1178,5 +1178,15 @@
       "Enter symptom name": "Digite o nome do sintoma",
       "Symptom name required": "O nome do sintoma é obrigatório",
       "Custom symptom": "Sintoma personalizado"
-    }
- }
+    },
+  "terms": {
+    "title": "Política de privacidade",
+    "text": "Para usar o Raito, precisa de ler e aceitar a Política de privacidade. Explica que dados guardamos, para que os usamos e como exercer os seus direitos.",
+    "link": "Ler a Política de privacidade",
+    "check": "Li e aceito a Política de privacidade e consinto o tratamento dos meus dados de saúde para usar o Raito.",
+    "required": "Marque a caixa para continuar",
+    "accept": "Aceitar e continuar",
+    "exit": "Sair",
+    "notice": "Ao entrar pela primeira vez, pediremos que aceite a"
+  }
+}
