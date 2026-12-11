@@ -2,8 +2,8 @@ import { Router } from '@angular/router';
 import { Injectable } from '@angular/core';
 import { environment } from '../../../environments/environment';
 import { HttpClient } from "@angular/common/http";
-import { Observable, of } from 'rxjs';
-import { catchError, tap } from 'rxjs/operators'
+import { Observable, of, from } from 'rxjs';
+import { catchError, switchMap, tap } from 'rxjs/operators'
 import decode from 'jwt-decode';
 import { ICurrentPatient } from './ICurrentPatient.interface';
 import { AuthServiceFirebase } from "app/shared/services/auth.service.firebase";
@@ -132,8 +132,10 @@ export class AuthService {
 
   signinWith(formValue: any): Observable<boolean> {
     //your code for signing up the new user
-    return this.http.post(environment.api+'/api/signwith',formValue)
-    .pipe(
+    // El servidor identifica al usuario con el ID token de Firebase, no con el correo del formulario.
+    const idToken$ = from(this.authServiceFirebase.afAuth.currentUser.then(u => u ? u.getIdToken() : null));
+    return idToken$.pipe(
+      switchMap(idToken => this.http.post(environment.api+'/api/signwith', { ...formValue, idToken: idToken })),
       tap((res: any) => {
           if(res.message == "You have successfully logged in"){
             //entrar en la app
