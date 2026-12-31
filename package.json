@@ -56,7 +56,7 @@
     "zone.js": "~0.15.1"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "21.2.29",
+    "@angular-devkit/build-angular": "21.2.34",
     "@angular/cli": "22.3.1",
     "@angular/compiler-cli": "21.2.25",
     "@angular/language-service": "21.2.25",
@@ -89,9 +89,14 @@
     "body-parser": "^1.20.6",
     "dompurify": "^3.5.0",
     "follow-redirects": "^1.16.1",
-    "qs": "^6.16.2"
+    "qs": "^6.16.2",
+    "@firebase/firestore": {
+      "@grpc/grpc-js": "^1.13.7"
+    },
+    "beasties": "^0.5.4",
+    "terser": "^5.51.3"
   },
   "volta": {
-    "node": "20.19.0"
+    "node": "22.22.3"
   }
 }
