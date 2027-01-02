@@ -177,7 +177,7 @@ export class MedicationComponent implements OnInit, OnDestroy{
   confirmDeleteDrug(index){
     Swal.fire({
         title: this.translate.instant("generics.Are you sure?"),
-        html: this.translate.instant("generics.Delete")+': '+ this.medications.drugs[index].name,
+        text: this.translate.instant("generics.Delete")+': '+ this.medications.drugs[index].name,
         icon: 'warning',
         showCancelButton: true,
         confirmButtonColor: '#0CC27E',
@@ -252,7 +252,7 @@ export class MedicationComponent implements OnInit, OnDestroy{
   confirmDeleteSideEffect(index){
     Swal.fire({
         title: this.translate.instant("generics.Are you sure?"),
-        html: this.translate.instant("generics.Delete")+': '+ this.medications.sideEffects[index].name,
+        text: this.translate.instant("generics.Delete")+': '+ this.medications.sideEffects[index].name,
         icon: 'warning',
         showCancelButton: true,
         confirmButtonColor: '#0CC27E',
@@ -327,7 +327,7 @@ export class MedicationComponent implements OnInit, OnDestroy{
   confirmDeleteAdverseEffect(index){
     Swal.fire({
         title: this.translate.instant("generics.Are you sure?"),
-        html: this.translate.instant("generics.Delete")+': '+ this.medications.adverseEffects[index].name,
+        text: this.translate.instant("generics.Delete")+': '+ this.medications.adverseEffects[index].name,
         icon: 'warning',
         showCancelButton: true,
         confirmButtonColor: '#0CC27E',

@@ -194,7 +194,7 @@ export class MedicationComponent implements OnInit, OnDestroy {
     }else{
       this.ageFromDateOfBirthday(this.authService.getCurrentPatient().birthDate);
     }
-    var patt = new RegExp('[0-9]+([\,\.][0-9]+)?$');
+    var patt = /[0-9]+([,.][0-9]+)?$/;
     this.subscription.add(this.patientService.getPatientWeight()
       .subscribe((res: any) => {
         this.loadTranslationsElements();
@@ -999,7 +999,7 @@ export class MedicationComponent implements OnInit, OnDestroy {
   deleteDose(medication) {
     Swal.fire({
       title: this.translate.instant("generics.Are you sure?"),
-      html: this.translate.instant("generics.Delete") + ': ' + medication.drugTranslate + ' <br> (Dose: ' + medication.dose + ')',
+      text: this.translate.instant("generics.Delete") + ': ' + medication.drugTranslate + ' (Dose: ' + medication.dose + ')',
       icon: 'warning',
       showCancelButton: true,
       confirmButtonColor: '#0CC27E',
@@ -1029,7 +1029,7 @@ export class MedicationComponent implements OnInit, OnDestroy {
   deleteMedication(medication) {
     Swal.fire({
       title: this.translate.instant("generics.Are you sure?"),
-      html: this.translate.instant("generics.Delete") + ': ' + medication.drugTranslate,
+      text: this.translate.instant("generics.Delete") + ': ' + medication.drugTranslate,
       icon: 'warning',
       showCancelButton: true,
       confirmButtonColor: '#0CC27E',

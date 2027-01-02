@@ -48,7 +48,7 @@ export class AuthInterceptor implements HttpInterceptor {
       }
     }
 
-    if (req.url.indexOf(environment.f29bio) !== -1 || req.url.indexOf(environment.f29api) !== -1 || req.url.indexOf('https://clinicaltrials') !== -1 || req.url.indexOf('logic.azure.com') !== -1 || req.url.indexOf(environment.urlDxv2) !== -1 || req.url.indexOf('http://ipinfo.io') !== -1) {
+    if (req.url.indexOf(environment.f29bio) !== -1 || req.url.indexOf(environment.f29api) !== -1 || req.url.indexOf('https://clinicaltrials') !== -1 || /^https:\/\/[^/?#]+\.logic\.azure\.com[:/]/.test(req.url) || req.url.indexOf(environment.urlDxv2) !== -1 || /^http:\/\/ipinfo\.io(\/|$)/.test(req.url)) {
       isExternalReq = true;
     }
 

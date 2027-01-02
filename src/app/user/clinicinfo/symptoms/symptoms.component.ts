@@ -300,7 +300,7 @@ export class SymptomsComponent implements OnInit {
 
   confirmDeletePhenotype2(index, index2) {
     Swal.fire({
-      title: this.translate.instant("generics.Are you sure delete") + " " + this.phenotype.data[index].name + " ?",
+      titleText: this.translate.instant("generics.Are you sure delete") + " " + this.phenotype.data[index].name + " ?",
       icon: 'warning',
       showCancelButton: true,
       confirmButtonColor: '#2F8BE6',

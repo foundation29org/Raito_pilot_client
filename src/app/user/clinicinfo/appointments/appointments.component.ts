@@ -69,7 +69,7 @@ export class AppointmentsComponent implements OnInit, OnDestroy{
         //this.events = this.events.filter(iEvent => iEvent !== event);
         Swal.fire({
           title: this.translate.instant("generics.Are you sure?"),
-          html: this.translate.instant("generics.Delete")+': '+ event.title,
+          text: this.translate.instant("generics.Delete")+': '+ event.title,
           icon: 'warning',
           showCancelButton: true,
           confirmButtonColor: '#0CC27E',
@@ -312,7 +312,7 @@ export class AppointmentsComponent implements OnInit, OnDestroy{
   confirmDeleteSeizure(event){
     Swal.fire({
       title: this.translate.instant("generics.Are you sure?"),
-      html: this.translate.instant("generics.Delete")+': '+ event.title,
+      text: this.translate.instant("generics.Delete")+': '+ event.title,
       icon: 'warning',
       showCancelButton: true,
       confirmButtonColor: '#0CC27E',
