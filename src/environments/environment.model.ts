@@ -22,8 +22,8 @@ export interface Environment {
   f29bio: string;
   /** f29api service URL */
   f29api: string;
-  /** Hotjar ID */
-  hotjarSiteId: string | number;
+  /** Not used any more. Optional so that existing environment files still compile */
+  hotjarSiteId?: string | number;
   /** Dx29 v2 URL */
   urlDxv2: string;
   /** OpenRaito URL */

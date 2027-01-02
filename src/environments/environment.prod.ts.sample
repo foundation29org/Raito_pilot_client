@@ -8,7 +8,6 @@ export const environment: Environment = {
   ncrService: undefined,  // NCR service URL
   f29bio: undefined,  // f29Bio service URL
   f29api: undefined,  // f29api service URL
-  hotjarSiteId: undefined,  // Hotjar ID
   urlDxv2: undefined,  // Dx29 v2 URL
   urlOpenRaito: undefined,  // OpenRaito URL
   apiKeyGoogle: undefined,  // Google API key
