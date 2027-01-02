@@ -1138,10 +1138,14 @@ getUniqueFileName() {
   var chars = "0123456789abcdefghijklmnopqrstuvwxyz!@$^*()ABCDEFGHIJKLMNOPQRSTUVWXYZ";
   var passwordLength = 20;
   var password = "";
-  for (var i = 0; i <= passwordLength; i++) {
-    var randomNumber = Math.floor(Math.random() * chars.length);
-    password += chars.substring(randomNumber, randomNumber +1);
-   }
+  // This token opens the shared data, so it must not be predictable
+  var limit = 256 - (256 % chars.length);
+  while (password.length <= passwordLength) {
+    var randomByte = crypto.getRandomValues(new Uint8Array(1))[0];
+    if (randomByte < limit) {
+      password += chars[randomByte % chars.length];
+    }
+  }
    //var url = environment.urlRaito+'/?key='+this.authService.getCurrentPatient().sub+'&token='+password
    var url = '/?key='+this.authService.getCurrentPatient().sub+'&token='+password
    //var url = password

@@ -82,7 +82,7 @@
 										<div class="mt-2" style="padding-bottom: 1rem !important;">
 											<input #input type="text" name="searchDiseaseField" id="searchDiseaseField"
 												#inputManualSymptoms
-												class="form-control inputSearch2 d-inline data-hj-allow"
+												class="form-control inputSearch2 d-inline"
 												[(ngModel)]="searchDiseaseField" [ngbTypeahead]="searchDiseases"
 												[resultTemplate]="rt" [inputFormatter]="formatter1" (paste)="searchDiseases"
 												placeholder="{{'dashboardpatient.Search condition' | translate }}"

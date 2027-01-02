@@ -450,7 +450,7 @@ export class MedicalRecordsComponent implements OnInit, OnDestroy {
     var filename = '';
     filename = file.simplename;
     Swal.fire({
-      title: this.translate.instant("generics.Are you sure delete") + " " + filename + " ?",
+      titleText: this.translate.instant("generics.Are you sure delete") + " " + filename + " ?",
       icon: 'warning',
       showCancelButton: true,
       confirmButtonColor: '#2F8BE6',

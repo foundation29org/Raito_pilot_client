@@ -261,10 +261,10 @@ export class CalendarsComponent implements OnInit, OnDestroy{
       }
 			var cogerhora = seizurelist[i].Date_Time.split(' ');
 
-			newEvent.notes = newEvent.notes + this.parsearacentos(seizurelist[i].triggernotes);//no va
-			newEvent.notes = newEvent.notes + this.parsearacentos(seizurelist[i].descriptothervalue);//no va
-			newEvent.notes = newEvent.notes + this.parsearacentos(seizurelist[i].descriptnotes);//no va
-			newEvent.notes = newEvent.notes + this.parsearacentos(seizurelist[i].postnotes);
+			newEvent.notes = newEvent.notes + this.removeLineBreaks(seizurelist[i].triggernotes);//no va
+			newEvent.notes = newEvent.notes + this.removeLineBreaks(seizurelist[i].descriptothervalue);//no va
+			newEvent.notes = newEvent.notes + this.removeLineBreaks(seizurelist[i].descriptnotes);//no va
+			newEvent.notes = newEvent.notes + this.removeLineBreaks(seizurelist[i].postnotes);
 
       var parsedate = cogerhora[0]+"T00:00:00.000Z";
       newEvent.GUID= seizurelist[i].DateTimeEntered;
@@ -327,62 +327,9 @@ export class CalendarsComponent implements OnInit, OnDestroy{
       return resultado;
   }
 
-  parsearacentos(textoparsear){
-    var foo=textoparsear;
-
-    if(foo.indexOf('\r')!=-1){
-     foo=foo.replace("\r", ' ');
-    }
-    if(foo.indexOf('\n')!=-1){
-     foo=foo.replace("\n", ' ');
-    }
-
-    //á
-    if(foo.indexOf('\u00e1')!=-1){
-     foo=foo.replace("\u00e1", 'á');
-    }
-    //é
-    if(foo.indexOf('\u00e9')!=-1){
-     foo=foo.replace("\u00e9", 'é');
-    }
-    //í
-    if(foo.indexOf('\u00ed')!=-1){
-     foo=foo.replace("\u00ed", 'í');
-    }
-    //ó
-    if(foo.indexOf('\u00f3')!=-1){
-     foo=foo.replace("\u00f3", 'ó');
-    }
-    //ú
-    if(foo.indexOf('\u00fa')!=-1){
-     foo=foo.replace("\u00fa", 'ú');
-    }
-    //Á
-    if(foo.indexOf('\u00c1')!=-1){
-     foo=foo.replace("\u00c1", 'Á');
-    }
-    //É
-    if(foo.indexOf('\u00c9')!=-1){
-     foo=foo.replace("\u00c9", 'É');
-    }
-    //Ó
-    if(foo.indexOf('\u00d3')!=-1){
-     foo=foo.replace("\u00d3", 'Ó');
-    }
-    //Ú
-    if(foo.indexOf('\u00da')!=-1){
-     foo=foo.replace("\u00da", 'Ú');
-    }
-    //ñ
-    if(foo.indexOf('\u00f1')!=-1){
-     foo=foo.replace("\u00f1", 'ñ');
-    }
-    //Ñ
-    if(foo.indexOf('\u00d1')!=-1){
-     foo=foo.replace("\u00d1", 'Ñ');
-    }
-    return foo;
-}
+  removeLineBreaks(text) {
+    return text.replace(/[\r\n]/g, ' ');
+  }
 
   saveMassiveSeizures(listToUpload){
     this.subscription.add( this.http.post(environment.api+'/api/massiveseizures/'+this.authService.getCurrentPatient().sub, listToUpload)
